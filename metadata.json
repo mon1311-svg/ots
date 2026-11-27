@@ -1,0 +1,6 @@
+{
+  "name": "TallerOps",
+  "description": "Aplicación Android para visualizar, filtrar, analizar y dar seguimiento a órdenes de trabajo industriales y de mantenimiento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">TallerOps</string>
+    <string name="nav_orders">Órdenes</string>
+    <string name="nav_dashboard">Tablero</string>
+    <string name="nav_schedule">Agenda</string>
+    <string name="search_orders_hint">Buscar folio, equipo, zona o técnico…</string>
+    <string name="new_order_button">Nueva orden</string>
+    <string name="empty_orders_title">Sin órdenes coincidentes</string>
+    <string name="empty_orders_subtitle">Ajusta los filtros de estatus, tipo de obra o el texto de búsqueda para ver más resultados.</string>
+    <string name="clear_filters">Limpiar filtros</string>
+    <string name="back_content_description">Volver</string>
+    <string name="detail_select_prompt_title">Selecciona una orden de trabajo</string>
+    <string name="detail_select_prompt_subtitle">Elige cualquier orden de la lista para inspeccionar sus tareas, técnico asignado, historial y estado operativo.</string>
+    <string name="export_csv_action">Exportar reporte PDF o CSV</string>
+    <string name="export_csv_dialog_title">Exportar reporte</string>
+    <string name="export_csv_share_button">Compartir</string>
+    <string name="export_csv_save_button">Guardar</string>
+    <string name="voice_search_cd">Buscar por voz</string>
+    <string name="voice_search_title">Búsqueda por voz</string>
+    <string name="voice_search_listening">Escuchando comando o búsqueda…</string>
+    <string name="voice_search_prompt">Di un folio PTE, descripción, estatus o comando (ej. "En proceso")</string>
+</resources>
